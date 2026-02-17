@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment variables (SECRETS!)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+pgdata/
+redisdata/
+
+# Build
+dist/
+build/
+
+# Misc
+.cache/
+*.tmp
