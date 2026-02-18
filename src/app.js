@@ -3,6 +3,7 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import db from './config/db.js';
 import heartbeatsRoutes from './routes/heartbeat.routes.js';
+import analyticsRoutes from './routes/analytics.routes.js';
 import authRoutes from './routes/auth.routes.js';
 import { authenticate } from './middleware/auth.js';
 
@@ -39,6 +40,7 @@ console.log('JWT_SECRET is:', process.env.JWT_SECRET);
 //Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/heartbeats', heartbeatsRoutes)
+app.use('/api/analytics', analyticsRoutes);
 
 
 
